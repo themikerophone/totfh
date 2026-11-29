@@ -1,6 +1,6 @@
 > [!infobox|right]
 > # **Continent of Tyrith**
->![[tyrith map.png]]
+>![[Tyrith without city names.png]]
 > 
 > ###### **General  Information**
 > |  |  |
